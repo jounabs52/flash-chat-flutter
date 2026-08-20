@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960532745491",
+    "project_id": "flash-chat-ce1c1",
+    "storage_bucket": "flash-chat-ce1c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960532745491:android:be79af5cb653114b3f9ee6",
+        "android_client_info": {
+          "package_name": "co.orbitcode.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd-e-gOS165PfYCDTkwXJjLgdKIaxpdx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

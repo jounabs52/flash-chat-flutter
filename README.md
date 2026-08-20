@@ -14,7 +14,15 @@ We’re going to build a modern messaging app where users can sign up and log in
 
 ![Finished App](https://github.com/londonappbrewery/Images/blob/master/flash_chat_flutter_demo.gif)
 
-## What you will learn
+## Modern Updates
+
+This project has been updated to use:
+- **Flutter 3.x** with full **Null Safety**.
+- **Material 3** for a modern UI/UX.
+- **Firebase 3.x/5.x** (latest versions of core, auth, and firestore).
+- **Animated Text Kit** for enhanced animations.
+- **Modal Progress HUD** for better user experience during async operations.
+- Refactored code with **reusable components** and **named routes**.
 
 - How to incorporate Firebase into your Flutter projects.
 - How to use Firebase authentication to register and sign in users.
